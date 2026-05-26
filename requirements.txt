@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+PyMuPDF
+requests
+pandas
+duckduckgo-search
+beautifulsoup4
+sentence-transformers
+scikit-learn
